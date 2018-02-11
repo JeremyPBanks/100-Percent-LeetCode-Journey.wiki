@@ -10,7 +10,7 @@ Total Problems: 5/779
 * HARD Problems Completed: 0
 ~~~~~~~~~~~~~~~~~~~~~~~
 ~~~~~~~~~~~~~~~~~~~~~~~
-* Problems Solved Using Python: 1/1
+* Problems Solved Using Python: 1/2
 * Problems Solved Using Java: 2/2
 * Problems Solved Using C: 0/1
 * Problems Solved Using C++: 0/1
