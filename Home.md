@@ -3,15 +3,15 @@ Welcome to the 100-Percent-LeetCode-Journey hub for all of my completed problems
 
 **Stats:**
 
-Total Problems: 5/779
+Total Problems: 6/779
 ~~~~~~~~~~~~~~~~~~~~~~~
 * EASY Problems Completed: 3
-* MEDIUM Problems Completed: 2
+* MEDIUM Problems Completed: 3
 * HARD Problems Completed: 0
 ~~~~~~~~~~~~~~~~~~~~~~~
 ~~~~~~~~~~~~~~~~~~~~~~~
-* Problems Solved Using Python: 1/2
-* Problems Solved Using Java: 2/2
+* Problems Solved Using Python: 1/3
+* Problems Solved Using Java: 3/3
 * Problems Solved Using C: 0/1
 * Problems Solved Using C++: 0/1
 * Problems Solved Using C#: 0/1
