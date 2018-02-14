@@ -12,9 +12,10 @@ Total Problems: 6/779
 ~~~~~~~~~~~~~~~~~~~~~~~
 * Problems Solved Using Python: 1/3
 * Problems Solved Using Java: 3/3
-* Problems Solved Using C: 0/1
-* Problems Solved Using C++: 0/1
-* Problems Solved Using C#: 0/1
+* Problems Solved Using C: 1/3
+* Problems Solved Using C++: 0/3
+* Problems Solved Using C#: 0/3
+* Problems Solved Using JavaScript: 0/3
 ~~~~~~~~~~~~~~~~~~~~~~~
 ~~~~~~~~~~~~~~~~~~~~~~~
 * Problems Solved Using MySQL: 3/3
