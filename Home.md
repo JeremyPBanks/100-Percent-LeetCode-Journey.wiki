@@ -3,24 +3,24 @@ Welcome to the 100-Percent-LeetCode-Journey hub for all of my completed problems
 
 **Stats:**
 
-Total Problems: 6/779
+Total Problems: 7/779
 ~~~~~~~~~~~~~~~~~~~~~~~
-* EASY Problems Completed: 3
+* EASY Problems Completed: 4
 * MEDIUM Problems Completed: 3
 * HARD Problems Completed: 0
 ~~~~~~~~~~~~~~~~~~~~~~~
 ~~~~~~~~~~~~~~~~~~~~~~~
-* Problems Solved Using Python: 2/3
-* Problems Solved Using Java: 3/3
-* Problems Solved Using C: 2/3
-* Problems Solved Using C++: 2/3
-* Problems Solved Using C#: 1/3
-* Problems Solved Using JavaScript: 1/3
-* Problems Solved Using Ruby: 1/3
-* Problems Solved Using Swift: 1/3
-* Problems Solved Using Go: 0/3
-* Problems Solved Using Scala: 0/3
-* Problems Solved Using Kotlin: 0/3
+* Problems Solved Using Python: 2/4
+* Problems Solved Using Java: 3/4
+* Problems Solved Using C: 3/4
+* Problems Solved Using C++: 2/4
+* Problems Solved Using C#: 1/4
+* Problems Solved Using JavaScript: 1/4
+* Problems Solved Using Ruby: 1/4
+* Problems Solved Using Swift: 1/4
+* Problems Solved Using Go: 1/4
+* Problems Solved Using Scala: 0/4
+* Problems Solved Using Kotlin: 0/4
 ~~~~~~~~~~~~~~~~~~~~~~~
 ~~~~~~~~~~~~~~~~~~~~~~~
 * Problems Solved Using MySQL: 3/3
