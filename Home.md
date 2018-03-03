@@ -19,8 +19,8 @@ Total Problems: 7/779
 * Problems Solved Using Ruby: 1/4
 * Problems Solved Using Swift: 1/4
 * Problems Solved Using Go: 1/4
-* Problems Solved Using Scala: 0/4
-* Problems Solved Using Kotlin: 0/4
+* Problems Solved Using Scala: 1/4
+* Problems Solved Using Kotlin: 1/4
 ~~~~~~~~~~~~~~~~~~~~~~~
 ~~~~~~~~~~~~~~~~~~~~~~~
 * Problems Solved Using MySQL: 3/3
